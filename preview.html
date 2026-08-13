@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unbify Design System — Preview</title>
+  <link rel="stylesheet" href="unbify-design-system.css">
+  <style>
+    /* page-only layout helpers (not part of the system) */
+    .wrap { max-width: 960px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    .sec { margin-top: 2.5rem; }
+    .sec > .eyebrow { font-family: var(--font-mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted-foreground); margin-bottom: .9rem; }
+    .row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px,1fr)); gap: .75rem; }
+    .sw { border-radius: var(--radius-md); border: 1px solid var(--border); overflow: hidden; font-size: var(--text-xs); }
+    .sw .chip-color { height: 56px; }
+    .sw .meta { padding: .4rem .55rem; background: var(--card); color: var(--muted-foreground); }
+    .sw .meta b { display:block; color: var(--foreground); font-weight:600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="eyebrow" style="font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--coral)">Unbify · Design System</span>
+    <h1 style="font-size:var(--text-5xl);margin:.4rem 0 0">Everything, one brand.</h1>
+    <p style="color:var(--muted-foreground);font-size:var(--text-lg);max-width:34rem">Rubik headings, Inter body, warm cream surfaces and a coral accent — the same tokens power every Unbify product.</p>
+
+    <div class="sec">
+      <div class="eyebrow">Buttons</div>
+      <div class="row">
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-secondary">Secondary</button>
+        <button class="btn btn-outline">Outline</button>
+        <button class="btn btn-ghost">Ghost</button>
+        <button class="btn btn-destructive">Delete</button>
+        <button class="btn btn-link">Learn more</button>
+      </div>
+      <div class="row" style="margin-top:.75rem">
+        <button class="btn btn-primary btn-sm">Small</button>
+        <button class="btn btn-primary">Default</button>
+        <button class="btn btn-primary btn-lg">Large</button>
+        <button class="btn btn-primary" disabled>Disabled</button>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Cards</div>
+      <div class="grid">
+        <div class="card card-interactive">
+          <div class="row" style="justify-content:space-between">
+            <span style="color:var(--muted-foreground);font-size:var(--text-sm)">Ayush Kumar</span>
+            <span class="badge badge-published">Published</span>
+          </div>
+          <h3 style="margin:.6rem 0 0;display:flex;align-items:center;gap:.5rem">Scroller <span class="chip">Automation</span></h3>
+          <p style="color:var(--muted-foreground);font-size:var(--text-sm);margin:.4rem 0 0">A clean scrolling utility — just for the demo.</p>
+          <div class="row" style="justify-content:space-between;border-top:1px solid var(--border);margin-top:1.25rem;padding-top:1rem">
+            <div class="row" style="gap:.6rem">
+              <span class="tabular" style="font-weight:600">$110.00</span>
+              <span class="badge tabular">↗ 0 sales</span>
+            </div>
+            <a href="#" style="font-weight:600;font-size:var(--text-sm)">View →</a>
+          </div>
+        </div>
+        <div class="card card-interactive">
+          <div class="row" style="justify-content:space-between">
+            <span style="color:var(--muted-foreground);font-size:var(--text-sm)">Vedansha S.</span>
+            <span class="badge badge-listed">Listed</span>
+          </div>
+          <h3 style="margin:.6rem 0 0;display:flex;align-items:center;gap:.5rem">Voice Embedding <span class="chip">Chatbots</span></h3>
+          <p style="color:var(--muted-foreground);font-size:var(--text-sm);margin:.4rem 0 0">Checks authenticity of voices in real time.</p>
+          <div class="row" style="justify-content:space-between;border-top:1px solid var(--border);margin-top:1.25rem;padding-top:1rem">
+            <div class="row" style="gap:.6rem">
+              <span class="tabular" style="font-weight:600">$1,200.00</span>
+              <span class="badge tabular">↗ 3 sales</span>
+            </div>
+            <a href="#" style="font-weight:600;font-size:var(--text-sm)">View →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Forms</div>
+      <div style="max-width:24rem">
+        <label class="label">Solution name</label>
+        <input class="input" placeholder="e.g. Receipt Scanner">
+        <div style="height:.75rem"></div>
+        <textarea class="textarea" placeholder="Describe what it does…"></textarea>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Badges · Chips · Pills</div>
+      <div class="row">
+        <span class="badge badge-submitted">Submitted</span>
+        <span class="badge badge-review">In review</span>
+        <span class="badge badge-approved">Approved</span>
+        <span class="badge badge-listed">Listed</span>
+        <span class="badge badge-published">Published</span>
+        <span class="badge badge-rejected">Rejected</span>
+      </div>
+      <div class="row" style="margin-top:.75rem">
+        <span class="pill pill-active">All</span>
+        <span class="pill">Automation</span>
+        <span class="pill">Chatbots &amp; Agents</span>
+        <span class="pill pill-active-brand">Marketing AI</span>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Loading skeleton</div>
+      <div class="card" style="max-width:24rem">
+        <div class="skel" style="height:.9rem;width:40%"></div>
+        <div class="skel" style="height:1.1rem;width:70%;margin-top:.9rem"></div>
+        <div class="skel" style="height:.8rem;width:100%;margin-top:.7rem"></div>
+        <div class="skel" style="height:.8rem;width:85%;margin-top:.4rem"></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="eyebrow">Palette</div>
+      <div class="swatches">
+        <div class="sw"><div class="chip-color" style="background:var(--background)"></div><div class="meta"><b>Background</b>#F6F1E5</div></div>
+        <div class="sw"><div class="chip-color" style="background:var(--card)"></div><div class="meta"><b>Card</b>#FCFAF3</div></div>
+        <div class="sw"><div class="chip-color" style="background:var(--primary)"></div><div class="meta"><b>Coral</b>#BD613C</div></div>
+        <div class="sw"><div class="chip-color" style="background:var(--secondary)"></div><div class="meta"><b>Sand</b>#ECE6D8</div></div>
+        <div class="sw"><div class="chip-color" style="background:var(--ink)"></div><div class="meta"><b>Ink</b>#241F1B</div></div>
+        <div class="sw"><div class="chip-color" style="background:var(--teal)"></div><div class="meta"><b>Teal</b>#136759</div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
