@@ -13,7 +13,7 @@ components (buttons, cards, inputs, badges, skeletons).
 Add this to your HTML `<head>` (or import in your root layout):
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/gotoretreats-admin/unbify-design-system@main/unbify-design-system.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/AyushCodes160/unbify-design-system@main/unbify-design-system.css">
 ```
 
 React / Next.js — copy the file into your repo and import once in the root layout:
@@ -64,7 +64,7 @@ Open `preview.html` in a browser to see every component rendered.
 1. Edit `unbify-design-system.css` in this repo and push to `main`.
 2. All products pick up the change on their next load.
 3. jsDelivr caches for a bit — to make an update instant, hit the purge URL once:
-   `https://purge.jsdelivr.net/gh/gotoretreats-admin/unbify-design-system@main/unbify-design-system.css`
+   `https://purge.jsdelivr.net/gh/AyushCodes160/unbify-design-system@main/unbify-design-system.css`
 
 ---
 
